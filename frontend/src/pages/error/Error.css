@@ -1,0 +1,45 @@
+.error {
+  padding: 100px 0;
+  text-align: center;
+}
+
+.error-code {
+  font-size: 288px;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin: 0;
+}
+
+.error-text {
+  font-size: 36px;
+  font-weight: 500;
+  color: var(--primary-color);
+  margin: 66px 0 182px;
+}
+
+.error-link {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--primary-color);
+  text-decoration: underline;
+}
+
+.error-link:hover {
+  text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .error-code {
+    font-size: 96px;
+  }
+
+  .error-text {
+    font-size: 18px;
+    margin: 11px 58px 113px;
+  }
+
+  .error-link {
+    font-size: 14px;
+  }
+}

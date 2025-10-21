@@ -1,0 +1,50 @@
+.banner {
+  position: relative;
+  width: 100%;
+  height: 223px;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  margin-bottom: 43px;
+}
+
+.banner-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-text {
+  color: var(--white);
+  font-size: 48px;
+  font-weight: 500;
+  text-align: center;
+  padding: 0 20px;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .banner {
+    height: 111px;
+    border-radius: var(--border-radius-small);
+  }
+
+  .banner-text {
+    font-size: 24px;
+    text-align: left;
+    padding: 0 16px;
+  }
+}

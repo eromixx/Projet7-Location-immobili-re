@@ -1,0 +1,74 @@
+.collapse {
+  margin-bottom: 30px;
+}
+
+.collapse-header {
+  background-color: var(--primary-color);
+  color: var(--white);
+  border: none;
+  border-radius: var(--border-radius-small);
+  padding: 10px 20px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.collapse-header:hover {
+  background-color: #ff4a4a;
+}
+
+.collapse-title {
+  font-size: 24px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.collapse-arrow {
+  transition: transform 0.3s ease;
+  display: flex;
+  align-items: center;
+}
+
+.collapse-arrow.open {
+  transform: rotate(180deg);
+}
+
+.collapse-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.collapse-content.open {
+  max-height: 500px;
+}
+
+.collapse-text {
+  background-color: var(--bg-color);
+  color: var(--primary-color);
+  padding: 20px;
+  border-radius: 0 0 var(--border-radius-small) var(--border-radius-small);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .collapse-title {
+    font-size: 13px;
+  }
+
+  .collapse-text {
+    font-size: 12px;
+    padding: 15px;
+  }
+
+  .collapse-arrow svg {
+    width: 16px;
+    height: 9px;
+  }
+}

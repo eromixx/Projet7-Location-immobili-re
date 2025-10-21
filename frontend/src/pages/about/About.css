@@ -1,0 +1,19 @@
+.about {
+  padding: 40px 0;
+}
+
+.about-content {
+  max-width: 1023px;
+  margin: 38px auto 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about {
+    padding: 20px 0;
+  }
+
+  .about-content {
+    margin: 19px auto 0;
+  }
+}
